@@ -52,7 +52,7 @@ export const Header = ({
         <a href="/docs" onClick={followDocs}>
           Docs
         </a>
-        <a href="https://github.com/dudenamedjune/junebug" rel="noopener">
+        <a href="https://github.com/turinglamarr/junebug" rel="noopener">
           GitHub
           <Icon name="external" small />
         </a>
@@ -100,7 +100,7 @@ export const Drawer = ({ open, onClose }: { readonly open: boolean; readonly onC
       >
         Docs
       </a>
-      <a href="https://github.com/dudenamedjune/junebug" rel="noopener" onClick={onClose}>
+      <a href="https://github.com/turinglamarr/junebug" rel="noopener" onClick={onClose}>
         GitHub
       </a>
     </nav>
