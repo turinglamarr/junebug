@@ -20,7 +20,7 @@ const blobHref = (cite: string): string => {
   if (cite.startsWith("https://") || cite.startsWith("http://")) {
     return cite;
   }
-  return `https://github.com/dudenamedjune/junebug/blob/${GROUND_TRUTH_COMMIT}/${cite}`;
+  return `https://github.com/turinglamarr/junebug/blob/${GROUND_TRUTH_COMMIT}/${cite}`;
 };
 
 const runPrint = async (bytes: Uint8Array): Promise<string> => {

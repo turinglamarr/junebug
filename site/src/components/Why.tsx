@@ -63,7 +63,7 @@ export const Why = () => (
             </div>
             <CodeBlock lines={profileLines} label="jb.toml capability boundary" />
           </div>
-          <a className="link" href="https://github.com/dudenamedjune/junebug/tree/main/hosts/web" rel="noopener">
+          <a className="link" href="https://github.com/turinglamarr/junebug/tree/main/hosts/web" rel="noopener">
             See the web host
             <Icon name="arrow" small />
           </a>
@@ -103,7 +103,7 @@ export const Why = () => (
             </div>
             <CodeBlock lines={checkLines} label="jb check diagnostics" />
           </div>
-          <a className="link" href="https://github.com/dudenamedjune/junebug/blob/main/tools/pkg/src/manifest.rs" rel="noopener">
+          <a className="link" href="https://github.com/turinglamarr/junebug/blob/main/tools/pkg/src/manifest.rs" rel="noopener">
             Read the jb-pkg manifest rules
             <Icon name="arrow" small />
           </a>
@@ -139,7 +139,7 @@ export const Why = () => (
           <p className="note" data-honest-note>
             The six logic examples grew 44%, 1313 → 1895. 06-words and the separate counter screen shrank.
           </p>
-          <a className="link" href="https://github.com/dudenamedjune/junebug/blob/main/changes/JCP-0010.md" rel="noopener">
+          <a className="link" href="https://github.com/turinglamarr/junebug/blob/main/changes/JCP-0010.md" rel="noopener">
             See the counts in JCP-0010
             <Icon name="arrow" small />
           </a>

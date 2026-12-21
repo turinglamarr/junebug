@@ -12,10 +12,10 @@ export const Footer = () => (
         <a href="/docs" onClick={followAppLink}>
           Docs
         </a>
-        <a href="https://github.com/dudenamedjune/junebug/blob/main/SPEC.md" rel="noopener">
+        <a href="https://github.com/turinglamarr/junebug/blob/main/SPEC.md" rel="noopener">
           Spec
         </a>
-        <a href="https://github.com/dudenamedjune/junebug" rel="noopener">
+        <a href="https://github.com/turinglamarr/junebug" rel="noopener">
           GitHub
         </a>
       </nav>

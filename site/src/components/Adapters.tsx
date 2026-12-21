@@ -128,7 +128,7 @@ export const Adapters = ({
               })}
             </div>
             <div className="ad-foot">
-              <a className="link" href="https://github.com/dudenamedjune/junebug/tree/main/hosts" rel="noopener">
+              <a className="link" href="https://github.com/turinglamarr/junebug/tree/main/hosts" rel="noopener">
                 Browse the host adapters on GitHub
                 <Icon name="arrow" small />
               </a>

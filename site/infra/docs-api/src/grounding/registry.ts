@@ -1,4 +1,4 @@
-// Ground truth from dudenamedjune/junebug at ad042948 (host ABI 2.0). Every entry names the file it came from.
+// Ground truth from turinglamarr/junebug at ad042948 (host ABI 2.0). Every entry names the file it came from.
 import raw from "../../data/ground-truth.json";
 import type { DemoId } from "../catalog/spec";
 import type { HostAbiFacts, PluginContractFacts } from "./abi-facts";

@@ -23,7 +23,7 @@ export const Hero = ({ selectedHost }: { readonly selectedHost: HostId }) => (
           Try the workbench
           <Icon name="arrow" />
         </a>
-        <a className="btn btn-outlined" href="https://github.com/dudenamedjune/junebug/blob/main/SPEC.md" rel="noopener">
+        <a className="btn btn-outlined" href="https://github.com/turinglamarr/junebug/blob/main/SPEC.md" rel="noopener">
           Read the spec
         </a>
       </div>
