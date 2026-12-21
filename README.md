@@ -206,3 +206,7 @@ cargo run --manifest-path tools/Cargo.toml -p jb-conformance -- doctest
 github actions runs `tools/conformance.py` and `tools/build_spec.py --check` on every push and pull request (`.github/workflows/ci.yml`). a red run does not merge. the last local count is in `conformance/last-run.txt`. that workflow does not run `hosts/verify-all.sh` or the codegen execute tests.
 
 JCP-0001 through JCP-0004 are folded into SPEC 0.2.0. JCP-0005 through JCP-0010 are folded into SPEC 0.3.0 (`changes/`). the screen evidence is under `spikes/jcp-0001`. the speed evidence is under `spikes/jcp-0003` and is not re-run by the conformance suite. the crypto measurements that chose the crates are under `spikes/jcp-0009`.
+
+## license
+
+MITNC-1.0 license (MIT + NO CLAUDE, source-available). See [`LICENSE`](./LICENSE).
